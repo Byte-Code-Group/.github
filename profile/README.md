@@ -1,15 +1,10 @@
-<!-- Cabeçalho animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f0c,50:141a17,100:3fd68c&height=220&section=header&text=Byte%20Code%20Group&fontSize=58&fontColor=e6efe9&fontAlignY=38&desc=Software%20feito%20com%20engenharia.&descSize=20&descAlignY=58&descColor=3fd68c&animation=fadeIn" width="100%" alt="Byte Code Group" />
-</p>
-
-<p align="center">
-  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/logo.png" width="120" alt="Logo da Byte Code Group" /></a>
+  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/hero.png" width="100%" alt="Byte Code Group — software feito com engenharia" /></a>
 </p>
 
 <p align="center">
   <a href="https://www.bytecodegroup.com.br">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FD68C&center=true&vCenter=true&width=640&lines=%24+git+push+origin+main;%E2%9C%93+tests+passed;%E2%9C%93+migrations+ok;%E2%9C%93+produ%C3%A7%C3%A3o+atualizada;Web+%C2%B7+Mobile+%C2%B7+API" alt="git push origin main → produção atualizada" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FD68C&center=true&vCenter=true&width=640&lines=Sistemas+web+sob+medida;Apps+Android+e+iOS;Sites+r%C3%A1pidos+e+index%C3%A1veis;Manuten%C3%A7%C3%A3o+e+evolu%C3%A7%C3%A3o" alt="Sistemas web · Apps mobile · Sites · Manutenção" />
   </a>
 </p>
 
