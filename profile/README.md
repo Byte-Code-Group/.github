@@ -4,6 +4,10 @@
 </p>
 
 <p align="center">
+  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/logo.png" width="120" alt="Logo da Byte Code Group" /></a>
+</p>
+
+<p align="center">
   <a href="https://www.bytecodegroup.com.br">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=3FD68C&center=true&vCenter=true&width=640&lines=%24+git+push+origin+main;%E2%9C%93+tests+passed;%E2%9C%93+migrations+ok;%E2%9C%93+produ%C3%A7%C3%A3o+atualizada;Web+%C2%B7+Mobile+%C2%B7+API" alt="git push origin main → produção atualizada" />
   </a>
