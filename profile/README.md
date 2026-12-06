@@ -119,6 +119,8 @@ flowchart LR
   <a href="https://www.bytecodegroup.com.br/#contato"><img src="https://img.shields.io/badge/iniciar%20um%20projeto-%E2%86%92-3fd68c?style=for-the-badge&labelColor=0a0f0c" alt="Iniciar um projeto" /></a>
 </p>
 
+<br />
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fd68c,50:141a17,100:0a0f0c&height=120&section=footer&text=web%20%C2%B7%20mobile%20%C2%B7%20api&fontSize=18&fontColor=e6efe9&fontAlignY=70" width="100%" alt="web · mobile · api" />
+  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/banner-pt.png" width="100%" alt="Byte Code Group — software feito com engenharia" /></a>
 </p>
