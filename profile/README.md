@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/hero.png" width="100%" alt="Byte Code Group — software feito com engenharia" /></a>
+  <a href="https://www.bytecodegroup.com.br"><img src="https://raw.githubusercontent.com/Byte-Code-Group/.github/main/assets/hero.png?v=2" width="100%" alt="Byte Code Group — software feito com engenharia" /></a>
 </p>
 
 <p align="center">
