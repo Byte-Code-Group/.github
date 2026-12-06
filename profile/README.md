@@ -90,17 +90,20 @@ flowchart LR
   <br />
   <img src="https://skillicons.dev/icons?i=flutter,dart,py,fastapi,dotnet,rust,docker,linux&theme=dark&perline=8" alt="Stack mobile e back-end" />
   <br />
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,bash,figma,vercel,nginx,vscode&theme=dark&perline=8" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,bash,tauri,figma,vercel,nginx&theme=dark&perline=8" alt="Ferramentas" />
 </p>
 
 ---
 
 ## `> open ./open-source`
 
-| Projeto | O que é |
-| --- | --- |
-| [**fidelidade-project**](https://github.com/Byte-Code-Group/fidelidade-project) | SaaS multi-tenant e white-label de programas de fidelidade, com cobrança integrada e WhatsApp. Feito com Next.js, Prisma e PostgreSQL. |
-| [**Biblioteca de componentes**](https://www.bytecodegroup.com.br/componentes) | 48 componentes de interface gratuitos em HTML + CSS puro, cada um com o nome técnico, quando usar e o código para copiar. |
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [**byte-vault**](https://github.com/Byte-Code-Group/byte-vault) | Gerenciador de senhas e autenticador 2FA seguro e offline-first, com TUI e CLI. | ![Rust](https://img.shields.io/badge/Rust-0a0f0c?logo=rust&logoColor=3fd68c) |
+| [**byte-cleaner**](https://github.com/Byte-Code-Group/byte-cleaner) | Otimizador de RAM, limpeza de disco e monitor de hardware (CPU, GPU, memória). | ![Rust](https://img.shields.io/badge/Rust-0a0f0c?logo=rust&logoColor=3fd68c) ![Tauri](https://img.shields.io/badge/Tauri-0a0f0c?logo=tauri&logoColor=3fd68c) |
+| [**project-hermes**](https://github.com/Byte-Code-Group/project-hermes) | Plataforma de e-mail marketing self-hosted. | ![TypeScript](https://img.shields.io/badge/TypeScript-0a0f0c?logo=typescript&logoColor=3fd68c) |
+| [**fidelidade-project**](https://github.com/Byte-Code-Group/fidelidade-project) | SaaS multi-tenant e white-label de programas de fidelidade, com cobrança integrada e WhatsApp. | ![Next.js](https://img.shields.io/badge/Next.js-0a0f0c?logo=nextdotjs&logoColor=3fd68c) ![Prisma](https://img.shields.io/badge/Prisma-0a0f0c?logo=prisma&logoColor=3fd68c) |
+| [**Biblioteca de componentes**](https://www.bytecodegroup.com.br/componentes) | 48 componentes de interface gratuitos em HTML + CSS puro, cada um com o nome técnico, quando usar e o código para copiar. | ![HTML](https://img.shields.io/badge/HTML%20%2B%20CSS-0a0f0c?logo=html5&logoColor=3fd68c) |
 
 ---
 
